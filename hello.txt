@@ -1,0 +1,4 @@
+hello world!!!!
+
+1st step  : initializing the git
+2nd step  : staging the file
